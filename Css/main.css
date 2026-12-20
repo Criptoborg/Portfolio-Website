@@ -1,0 +1,416 @@
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #fff;
+}
+
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+ul {
+  list-style: none;
+}
+
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+
+header {
+  border-bottom: 1px solid #ddd;
+  padding: 1rem 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content :space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+.logo-icon {
+  width: 20px;
+  height: 20px;
+  background: #1f1e1e;
+  border-radius: 4px;
+}
+
+nav ul {
+  display: flex;
+  gap: 1.3rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #333;
+  font-size: 0.95rem;
+}
+
+nav a[aria-current="page"] {
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+
+.hero {
+  text-align: center;
+  padding: 2.5rem 0 2rem;
+}
+
+.hero h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  color: #555;
+  font-size: 0.9rem;
+ 
+}
+
+
+main {
+  padding-bottom: 3rem;
+}
+
+.section-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid #eee;
+}
+
+
+.content-grid {
+  display: flex;
+  flex-direction: column;   /* Mobile: stacked */
+  gap: 2.2rem;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.item {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.95rem;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.item a {
+  font-size: 0.9rem;
+}
+
+
+.reviews {
+  margin-top: 3rem;
+}
+
+.reviews-grid {
+  display: flex;
+  flex-direction: column;   /* Mobile: stacked */
+  gap: 1.2rem;
+  margin-top: 1rem;
+}
+
+.review-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.3rem;
+  background: #fafafa;
+}
+
+.review-card p {
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.reviewer {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.reviewer strong {
+  display: block;
+  color: #222;
+  margin-bottom: 0.15rem;
+}
+
+
+
+footer {
+  border-top: 1rem solid #ddd;
+  padding: 1.2rem 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+
+@media (min-width: 768px) {
+  .hero h1 {
+    font-size: 2.1rem;
+  }
+
+
+  .content-grid {
+    flex-direction: row;
+    gap: 2rem;
+  }
+
+  .column {
+    flex: 1;
+  }
+
+  .reviews-grid {
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+
+  .review-card {
+    flex: 1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .content-grid {
+    gap: 2.5rem;
+  }
+}
+
+
+
+
+
+
+/* ========== CONTACT PAGE ========== */
+.page-header {
+  text-align: center;
+  padding: 2.5rem 0 1.5rem;
+}
+
+.page-header h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.page-header p {
+  color: #555;
+}
+
+.contact-form {
+  max-width: 550px;
+  margin: 0 auto 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.form-group label {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #404e5c;
+  
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+button[type="submit"] {
+  background-color: #222;
+  color: white;
+  border: none;
+  padding: 0.9rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 0.5rem;
+}
+
+button[type="submit"]:hover {
+  background-color: #be6a6a;
+  animation: fadeIn 0.5s infinite alternate;
+}
+
+
+/* ========== PROJECTS PAGE ========== */
+
+.page-header {
+  text-align: baseline;
+  padding: 2.5rem 0 1.8rem;
+}
+
+.page-header h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+.project-card {
+  background: #fafafa;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 1.5rem;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.project-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transform: translateY(-3px);
+}
+
+.project-card h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+  color: #222;
+}
+
+.project-card p {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.tech {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 1rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid #eee;
+}
+
+/* ========== ARTICLES PAGE ========== */
+.articles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  padding-bottom: 3rem;
+}
+
+.article-card {
+  background: #fafafa;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 1.5rem;
+  transition: box-shadow 0.25s ease;
+}
+
+.article-card:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.07);
+}
+
+.article-card h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.article-card p {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 0.8rem;
+  line-height: 1.5;
+}
+
+.category {
+  display: inline-block;
+  font-size: 0.8rem;
+  background: #eee;
+  color: #555;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (min-width: 700px) {
+  .page-header h1 {
+    font-size: 2.1rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.8rem;
+  }
+}
+
+@media (min-width: 1000px) {
+  .projects-grid {
+    gap: 2rem;
+  }
+}
