@@ -1,67 +1,74 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Explore software development projects by Emmanuel Abiodun.">
-
-    <meta name="author" content="Emmanuel Abiodun">
-
-    <meta name="keywords" content="Software Projects, Web Development, JavaScript, React, Node.js">
-
-    <title>Projects | Emmanuel Abiodun</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore software development projects by Emmanuel Abioye.">
+  <meta name="author" content="Emmanuel Abioye">
+  <title>Projects | Emmanuel Abioye</title>
+  <link rel="stylesheet" href="../Css/style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>Emmanuel Abioye</h1>
+  <header>
+    <div class="container header-inner">
+      <div class="logo">
+        <div class="logo-icon"></div>
+        <span>Emmanuel Abioye</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="mypage.html">Home</a></li>
+          <li><a href="project.html" aria-current="page">Projects</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-        <nav>
-            <ul>
-                <li><a href="mypage.html" aria-current="page">Home</a></li>
-                <li><a href="project.html" aria-current="page">Projects</a></li>
-                <li><a href="articles.html">Articles</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <section class="page-header">
+    <div class="container">
+      <h1>My Projects</h1>
+    </div>
+  </section>
 
-    <main>
+  <main>
+    <div class="container">
+      <div class="projects-grid">
 
-        <h2>My Projects</h2>
+        <article class="project-card">
+          <h2>Student Management System</h2>
+          <p>A system designed to manage student information and records.</p>
+          <p class="tech"><strong>Technologies:</strong> JavaScript, Node.js, Express.js, MongoDB</p>
+        </article>
 
-        <section>
-            <h3>Student Management System</h3>
-            <p>A system designed to manage student information and records.</p>
-            <p>Technologies: JavaScript, Node.js, Express.js and MongoDB.</p>
-        </section>
+        <article class="project-card">
+          <h2>Inventory Management System</h2>
+          <p>An application for managing products and inventory records.</p>
+          <p class="tech"><strong>Technologies:</strong> Node.js, Express.js, MongoDB</p>
+        </article>
+    <article class="project-card">
+          <h2>Digital Banking Application</h2>
+          <p>A banking application with user authentication, accounts and transactions.</p>
+          <p class="tech"><strong>Technologies:</strong> JavaScript, Node.js, MongoDB</p>
+        </article>
 
-        <section>
-            <h3>Inventory Management System</h3>
-            <p>An application for managing products and inventory records.</p>
-            <p>Technologies: Node.js, Express.js and MongoDB.</p>
-        </section>
+        <article class="project-card">
+          <h2>Public Transport Ticketing System</h2>
+          <p>A collaborative project designed to support public transport ticketing.</p>
+          <p class="tech"><strong>Technologies:</strong> React, Node.js, MongoDB</p>
+        </article>
 
-        <section>
-            <h3>Digital Banking Application</h3>
-            <p>A banking application with user authentication, accounts and transactions.</p>
-            <p>Technologies: JavaScript, Node.js and MongoDB.</p>
-        </section>
+      </div>
+    </div>
+  </main>
 
-        <section>
-            <h3>Public Transport Ticketing System</h3>
-            <p>A collaborative project designed to support public transport ticketing.</p>
-            <p>Technologies: React, Node.js and MongoDB.</p>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Emmanuel Abiodun. All rights reserved.</p>
-    </footer>
+  <footer>
+    <div class="container">
+      &copy; 2026 Emmanuel Abioye. All rights reserved.
+    </div>
+  </footer>
 
 </body>
 </html>

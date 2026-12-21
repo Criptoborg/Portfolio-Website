@@ -1,91 +1,73 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Contact Emmanuel Abiodun for software development opportunities and collaborations.">
-
-    <meta name="author" content="Emmanuel Abiodun">
-
-    <meta name="keywords" content="Contact, Emmanuel Abiodun, Software Developer">
-
-    <title>Contact | Emmanuel Abiodun</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Emmanuel Abioye for software development opportunities and collaborations.">
+  <meta name="author" content="Emmanuel Abioye">
+  <title>Contact | Emmanuel Abioye</title>
+  <link rel="stylesheet" href="../Css/style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>Emmanuel Abiodun</h1>
+  <header>
+    <div class="container header-inner">
+      <div class="logo">
+        <div class="logo-icon"></div>
+        <span>Emmanuel Abioye</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="mypage.html">Home</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-        <nav>
-            <ul>
-                <li><a href="mypage.html">Home</a></li>
-                <li><a href="project.html">Projects</a></li>
-                <li><a href="articles.html">Articles</a></li>
-                <li><a href="contact.html" aria-current="page">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <section class="page-header">
+    <div class="container">
+      <h1>Contact Me</h1>
+      <p>Have a question or want to work together? Send me a message.</p>
+    </div>
+  </section>
 
-    <main>
+  <main>
+    <div class="container">
+      <form class="contact-form" action="#" method="post">
 
-        <h2>Contact Me</h2>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        </div>
 
-        <p>Have a question or want to work together? Send me a message.</p>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
 
-        <form action="#" method="post">
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Enter message subject" required>
+        </div>
 
-            <div>
-                <label for="name">Full Name:</label>
-                <input
-                    type="text" id="name" name="name" placeholder="Enter your full name" required
-                >
-            </div>
+        <div class="form-group">
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+        </div>
 
-            <div>
-                <label for="email">Email Address:</label>
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Enter your email"
-                    required
-                >
-            </div>
+        <button type="submit">Send Message</button>
 
-            <div>
-                <label for="subject">Subject:</label>
-                <input
-                    type="text"
-                    id="subject"
-                    name="subject"
-                    placeholder="Enter message subject"
-                    required
-                >
-            </div>
+      </form>
+    </div>
+  </main>
 
-            <div>
-                <label for="message">Your Message:</label>
-                <textarea
-                    id="message"
-                    name="message"
-                    rows="6"
-                    placeholder="Write your message here"
-                    required
-                ></textarea>
-            </div>
-
-            <button type="submit">Send Message</button>
-
-        </form>
-
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Emmanuel Abiodun. All rights reserved.</p>
-    </footer>
+  <footer>
+    <div class="container">
+      &copy; 2026 Emmanuel Abioye. All rights reserved.
+    </div>
+  </footer>
 
 </body>
-</html>
